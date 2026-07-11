@@ -1,0 +1,30 @@
+# Build outputs
+build/
+cmake-build-*/
+
+# Compiled binaries
+dpi_simple
+dpi_mt
+dpi_full
+dpi_mt.dSYM/
+dpi_full.dSYM/
+dpi_simple.dSYM/
+dpi_full_dbg.dSYM/
+dpi_full_dbg
+test_core
+
+# Generated test artifacts
+*.pcap
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
